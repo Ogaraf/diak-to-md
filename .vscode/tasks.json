@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run offline tests",
+      "type": "shell",
+      "command": "python3 tests/test_diak_to_md.py"
+    }
+  ]
+}

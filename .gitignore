@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.pdf
+*.ppt
+*.pptx
+*.odp
+*.png
+*.jpg
+*.jpeg
+*.webp
+diak-to-md-jelentes.txt
+.DS_Store
+*.swp
+*.bak
